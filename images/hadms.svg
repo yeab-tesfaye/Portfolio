@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#472713"/>
+      <stop offset="100%" stop-color="#8a5630"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="18%" cy="82%" r="70%">
+      <stop offset="0%" stop-color="#f1c79e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f1c79e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <rect width="800" height="540" fill="url(#glow)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.9">
+    <path d="M620 400 h120 v90 h-120 z" stroke-width="3"/>
+    <path d="M600 400 l80 -55 l80 55" stroke-width="3"/>
+    <path d="M645 435 h20 v20 h-20 z M690 435 h20 v20 h-20 z" stroke-width="3"/>
+  </g>
+  <circle cx="120" cy="90" r="140" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+  <text x="80" y="245" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="88" font-weight="700" fill="#ffffff" letter-spacing="2">HADMS</text>
+  <text x="82" y="298" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="26" font-weight="500" fill="#f7e3cf">Housing Applicants Data Management System</text>
+  <g font-family="Poppins, Arial, Helvetica, sans-serif" font-size="18" fill="#ffffff">
+    <rect x="80" y="345" width="185" height="40" rx="20" fill="#ffffff" fill-opacity="0.14"/>
+    <text x="172" y="371" text-anchor="middle">Citywide Applications</text>
+    <rect x="280" y="345" width="205" height="40" rx="20" fill="#ffffff" fill-opacity="0.14"/>
+    <text x="382" y="371" text-anchor="middle">Multi-level Approvals</text>
+  </g>
+</svg>

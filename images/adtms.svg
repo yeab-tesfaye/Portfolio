@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540">
+  <defs>
+    <linearGradient id="bg" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#35200f"/>
+      <stop offset="100%" stop-color="#5b341a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="80%" r="65%">
+      <stop offset="0%" stop-color="#e6b98d" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#e6b98d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <rect width="800" height="540" fill="url(#glow)"/>
+  <g fill="none" stroke="#f0d3b4" stroke-opacity="0.3" stroke-width="3">
+    <rect x="620" y="45" width="110" height="140" rx="10"/>
+    <path d="M645 85 h60 M645 113 h60 M645 141 h40"/>
+    <rect x="655" y="105" width="110" height="140" rx="10"/>
+    <path d="M680 145 h60 M680 173 h60 M680 201 h40"/>
+  </g>
+  <text x="80" y="245" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="88" font-weight="700" fill="#ffffff" letter-spacing="2">ADTMS</text>
+  <text x="82" y="294" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="23" font-weight="500" fill="#f7e3cf">Archival &amp; Document Tracking Management System</text>
+  <g font-family="Poppins, Arial, Helvetica, sans-serif" font-size="16" fill="#ffffff">
+    <rect x="80" y="345" width="150" height="40" rx="20" fill="#ffffff" fill-opacity="0.14"/>
+    <text x="155" y="371" text-anchor="middle">Digital Archives</text>
+    <rect x="245" y="345" width="200" height="40" rx="20" fill="#ffffff" fill-opacity="0.14"/>
+    <text x="345" y="371" text-anchor="middle">Correspondence Tracking</text>
+    <rect x="460" y="345" width="180" height="40" rx="20" fill="#ffffff" fill-opacity="0.14"/>
+    <text x="550" y="371" text-anchor="middle">Multi-level Approvals</text>
+  </g>
+</svg>
