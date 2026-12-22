@@ -549,13 +549,22 @@ span {
   transform: scale(1.1);
 }
 
+.portfolio-box.hegawaqi-card img {
+  object-fit: contain;
+  padding: 1.5rem;
+  background: radial-gradient(circle at 50% 45%, #fdf8f2 0%, #f0e3d4 100%);
+}
+
 .portfolio-box .portfolio-layer {
   position: absolute;
   bottom: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(rgba(0, 0, 0, 0.1), var(--main-color));
+  background: linear-gradient(
+    rgba(18, 10, 5, 0.82),
+    rgba(71, 39, 19, 0.97)
+  );
   color: var(--white-color);
   display: flex;
   justify-content: center;
